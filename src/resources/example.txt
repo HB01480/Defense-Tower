@@ -1,0 +1,2 @@
+Hello, I'm from example.txt.
+Here's line 2
