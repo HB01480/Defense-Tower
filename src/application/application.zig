@@ -2,6 +2,7 @@ const std = @import("std");
 const sdl3 = @import("sdl3");
 
 const resources = @import("../resources.zig");
+const Clock = @import("clock.zig");
 
 
 pub const Application = struct {
@@ -13,6 +14,8 @@ pub const Application = struct {
 
     window: sdl3.video.Window,
     renderer: sdl3.render.Renderer,
+
+    clock: Clock,
 
 
     pub fn init(process_init: std.process.Init) !@This() {
@@ -35,6 +38,8 @@ pub const Application = struct {
 
         self.renderer = try .init(self.window, null);
         errdefer self.renderer.deinit();
+
+        self.clock = .init();
 
         try self.window.show();
         return self;
@@ -68,6 +73,7 @@ pub const Application = struct {
 
 
             try self.renderer.present();
+            self.clock.tick();
         }
     }
 };
