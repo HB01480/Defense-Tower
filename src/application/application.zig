@@ -39,6 +39,8 @@ pub const Application = struct {
         self.renderer = try .init(self.window, null);
         errdefer self.renderer.deinit();
 
+        try self.renderer.setVSync(.{.on_each_num_refresh = 1});
+
         self.clock = .init();
 
         try self.window.show();
