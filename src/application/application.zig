@@ -2,7 +2,7 @@ const std = @import("std");
 const sdl3 = @import("sdl3");
 
 const resources = @import("../resources.zig");
-const Clock = @import("clock.zig");
+const Clock = @import("Clock.zig");
 
 
 pub const Application = struct {
