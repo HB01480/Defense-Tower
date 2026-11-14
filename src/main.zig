@@ -1,6 +1,6 @@
 const std = @import("std");
 
-const Application = @import("application/application.zig");
+const Application = @import("application/Application.zig");
 
 
 pub fn main(process_init: std.process.Init) !void {
