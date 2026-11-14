@@ -4,7 +4,7 @@ const Application = @import("application/Application.zig");
 
 
 pub fn main(process_init: std.process.Init) !void {
-    var app = try Application.Application.init(process_init);
+    var app = try Application.init(process_init);
     defer app.deinit();
 
     try app.run();
