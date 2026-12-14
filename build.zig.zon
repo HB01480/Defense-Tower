@@ -3,8 +3,8 @@
     .version = "0.0.1",
     .dependencies = .{
         .sdl3 = .{
-            .url = "git+https://codeberg.org/7Games/zig-sdl3?ref=v0.2.7#03e1eff39b12fa0cc588d7baa48535326a63faf3",
-            .hash = "sdl3-0.2.7-NmT1Q810LgAJHkfhV4OFz6vfK4D8ETNE2UFJwBCwXh7-",
+            .url = "git+https://codeberg.org/7Games/zig-sdl3?ref=master#4f369e7fccc2df3aabb15468c5970410c734e255",
+            .hash = "sdl3-0.2.7-NmT1QxgnNwArttq-wNrQeX0mzFQ3pSg0nDsROIKM8A_p",
         },
     },
 
